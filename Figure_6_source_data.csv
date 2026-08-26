@@ -1,0 +1,21 @@
+Phenotype,Metric,Estimate,Lower95,Upper95
+Asthma,PPV,88.0,80.5,93.5
+Asthma,NPV,94.0,88.2,97.5
+Asthma,Sensitivity,93.6,86.8,97.4
+Asthma,Specificity,88.7,81.4,93.7
+Asthma,F1,90.7,84.5,94.8
+COPD,PPV,92.0,85.5,96.0
+COPD,NPV,96.0,90.8,98.8
+COPD,Sensitivity,95.8,89.8,98.8
+COPD,Specificity,92.3,85.8,96.3
+COPD,F1,93.9,88.5,97.2
+Acute asthma exacerbation,PPV,76.0,66.8,83.8
+Acute asthma exacerbation,NPV,89.0,81.5,94.2
+Acute asthma exacerbation,Sensitivity,87.4,78.5,93.6
+Acute asthma exacerbation,Specificity,78.8,70.2,85.8
+Acute asthma exacerbation,F1,81.7,73.2,88.5
+Explicit coexistence terminology,PPV,91.1,79.5,97.0
+Explicit coexistence terminology,NPV,94.0,87.8,97.8
+Explicit coexistence terminology,Sensitivity,87.2,75.0,94.8
+Explicit coexistence terminology,Specificity,95.9,90.2,98.8
+Explicit coexistence terminology,F1,89.1,78.5,95.2
